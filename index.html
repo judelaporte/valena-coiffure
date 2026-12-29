@@ -42,7 +42,7 @@ body[data-vue="clients"] .vue-clients, body[data-vue="pro"] .vue-pro{display:blo
 .sur::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
 h1,h2,h3{font-family:var(--titre);font-weight:500;letter-spacing:-.02em}
 h1{font-size:50px;line-height:1.06;margin:14px 0 16px}
-h2{font-size:40px;line-height:1.1}
+h2{font-size:36px;line-height:1.1}
 h1 em,h2 em{font-style:normal;color:var(--accent)}
 .intro{font-size:17px;max-width:520px}
 .gris{color:var(--gris)}
@@ -82,8 +82,8 @@ nav .btn{height:42px;padding:0 22px;margin-left:8px}
 .faits b{font-family:var(--titre);font-weight:600;font-size:17px}
 .faits span{font-size:13px;color:rgba(255,255,255,.85)}
 
-section{padding:88px 0}
-.tete{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:36px}
+section{padding:56px 0}
+.tete{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:24px}
 .tete h2{margin-top:10px}
 .tete p{max-width:420px;color:var(--gris)}
 .sable{background:var(--sable)}
@@ -91,45 +91,45 @@ section{padding:88px 0}
 /* la maison */
 .maison{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
 .maison .duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.maison .duo img{width:100%;height:420px;object-fit:cover;border-radius:var(--r)}
-.maison .duo img:last-child{margin-top:56px;height:364px}
-.maison h2{margin:12px 0 16px}
+.maison .duo img{width:100%;height:340px;object-fit:cover;border-radius:var(--r)}
+.maison .duo img:last-child{margin-top:40px;height:300px}
+.maison h2{margin:10px 0 12px}
 .maison>div>p{color:var(--gris)}
-.gestes{margin-top:26px;display:grid;gap:12px}
-.geste{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;background:var(--carte);border-radius:var(--r-sm);padding:16px 18px;box-shadow:0 1px 0 var(--ligne)}
-.geste i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--sable);color:var(--accent);font-style:normal;font-family:var(--titre);font-weight:600;font-size:15px}
-.geste h3{font-size:17px;font-weight:600;margin-bottom:2px}
-.geste p{color:var(--gris);font-size:14.5px}
+.gestes{margin-top:18px;display:grid;gap:8px}
+.geste{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:center;background:var(--carte);border-radius:var(--r-sm);padding:11px 16px;box-shadow:0 1px 0 var(--ligne)}
+.geste i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--sable);color:var(--accent);font-style:normal;font-family:var(--titre);font-weight:600;font-size:15px}
+.geste h3{font-size:16px;font-weight:600;margin-bottom:0}
+.geste p{color:var(--gris);font-size:14px;line-height:1.45}
 
 /* carte */
-.onglets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.onglets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .onglet{background:var(--carte);border:1px solid var(--ligne);border-radius:999px;padding:10px 20px;font-size:14.5px;font-weight:600;color:var(--encre)}
 .onglet[aria-selected="true"]{background:var(--encre);border-color:var(--encre);color:#fff}
 .panneau{display:none}
 .panneau.actif{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;background:var(--carte);border-radius:var(--r);padding:12px 32px 18px}
-.panneau .chapeau{grid-column:1/-1;color:var(--gris);font-size:15px;padding:16px 0 6px}
-.presta{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--ligne)}
+.panneau .chapeau{grid-column:1/-1;color:var(--gris);font-size:15px;padding:12px 0 2px}
+.presta{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--ligne)}
 .presta h3{font-family:var(--texte);font-size:16px;font-weight:600;letter-spacing:0}
 .presta p{font-size:13.5px;color:var(--gris)}
 .presta .points{display:none}
 .presta .prix{font-family:var(--titre);font-size:18px;font-weight:600;white-space:nowrap;background:var(--sable);border-radius:999px;padding:6px 14px}
 .presta .prix small{font-family:var(--texte);font-size:12px;font-weight:500;color:var(--gris);margin-right:4px}
-.bas-carte{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:24px}
+.bas-carte{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:18px}
 .bas-carte span{color:var(--gris);font-size:14.5px}
 
 /* salon */
 .galerie{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:16px}
-.galerie img{width:100%;height:290px;object-fit:cover;border-radius:var(--r)}
+.galerie img{width:100%;height:230px;object-fit:cover;border-radius:var(--r)}
 .infos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
-.infos div{background:var(--carte);border-radius:var(--r-sm);padding:18px 20px;border:1px solid var(--ligne)}
+.infos div{background:var(--carte);border-radius:var(--r-sm);padding:14px 18px;border:1px solid var(--ligne)}
 .infos dt{font-size:13px;font-weight:600;color:var(--accent);margin-bottom:4px}
 .infos dd{font-size:15px;font-weight:500}
 .infos dd small{display:block;color:var(--gris);font-weight:400;font-size:14px}
 
 /* bande rdv */
-.rdv{padding:0 0 88px}
-.rdv .boite{background:var(--encre);color:#fff;border-radius:32px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:32px}
-.rdv h2{font-size:38px}
+.rdv{padding:0 0 56px}
+.rdv .boite{background:var(--encre);color:#fff;border-radius:32px;padding:38px 48px;display:flex;justify-content:space-between;align-items:center;gap:32px}
+.rdv h2{font-size:32px}
 .rdv h2 em{color:var(--accent-clair)}
 .rdv p{color:rgba(255,255,255,.75);margin-top:8px}
 .rdv .btn-plein{background:#fff;color:var(--encre);border-color:#fff}
@@ -156,32 +156,32 @@ footer .desc{margin-top:14px;max-width:270px}
 /* vue pro */
 .espaces{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .espace{background:var(--carte);border-radius:var(--r);padding:12px;display:flex;flex-direction:column}
-.espace img{width:100%;height:220px;object-fit:cover;border-radius:16px}
-.espace .corps{padding:18px 12px 8px;display:flex;flex-direction:column;flex:1}
+.espace img{width:100%;height:160px;object-fit:cover;border-radius:16px}
+.espace .corps{padding:14px 10px 6px;display:flex;flex-direction:column;flex:1}
 .espace .sur{font-size:12.5px}
-.espace h3{font-size:24px;margin:6px 0 6px}
+.espace h3{font-size:22px;margin:4px 0 4px}
 .espace p{color:var(--gris);font-size:14.5px}
-.espace ul{list-style:none;margin:14px 0 18px;display:flex;flex-wrap:wrap;gap:6px}
+.espace ul{list-style:none;margin:10px 0 12px;display:flex;flex-wrap:wrap;gap:6px}
 .espace li{font-size:13px;font-weight:500;background:var(--sable);border-radius:999px;padding:5px 12px}
 .espace .prix{margin-top:auto;display:flex;align-items:baseline;gap:6px}
 .espace .prix b{font-family:var(--titre);font-size:30px;font-weight:600;line-height:1}
 .espace .prix small{font-size:13px;color:var(--gris)}
-.espace .btn{margin-top:14px;width:100%}
+.espace .btn{margin-top:12px;width:100%;height:44px}
 
 .atouts{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.atouts>img{width:100%;height:470px;object-fit:cover;border-radius:var(--r)}
+.atouts>img{width:100%;height:330px;object-fit:cover;border-radius:var(--r)}
 .atouts h2{margin:12px 0 4px}
-.etapes{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
-.etape{background:var(--carte);border:1px solid var(--ligne);border-radius:var(--r);padding:22px}
-.etape i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--encre);color:#fff;font-style:normal;font-family:var(--titre);font-weight:600}
-.etape h3{font-size:17px;font-weight:600;margin:14px 0 4px}
-.etape p{font-size:14px;color:var(--gris)}
+.etapes{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+.etape{display:grid;grid-template-columns:32px 1fr;column-gap:12px;align-items:center;background:var(--carte);border:1px solid var(--ligne);border-radius:var(--r-sm);padding:12px 14px}
+.etape i{grid-row:span 2;display:grid;place-items:center;width:32px;height:32px;font-size:14px;border-radius:50%;background:var(--encre);color:#fff;font-style:normal;font-family:var(--titre);font-weight:600}
+.etape h3{font-size:15px;font-weight:600;margin:0;line-height:1.3}
+.etape p{font-size:13px;color:var(--gris);line-height:1.4}
 
 .visite{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
 .visite h2{margin:12px 0 12px}
 .visite .contact{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
 .visite .contact span,.visite .contact a{background:var(--carte);border-radius:999px;padding:8px 16px;font-size:14.5px;font-weight:500}
-form{background:var(--carte);border-radius:var(--r);padding:32px}
+form{background:var(--carte);border-radius:var(--r);padding:26px}
 .rang{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 label.titre{display:block;font-size:13.5px;font-weight:600;margin-bottom:6px}
 input,select{width:100%;height:48px;border:1px solid var(--ligne);background:var(--fond);border-radius:14px;font:inherit;font-size:15px;color:var(--encre);padding:0 14px}
@@ -221,7 +221,7 @@ form .btn{margin-top:22px}
   .espaces{grid-template-columns:repeat(3,84%);overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-16px;padding-right:16px}
   .espace{scroll-snap-align:start}
   .atouts>img{height:300px}
-  .etapes{grid-template-columns:1fr 1fr}
+  .etapes{grid-template-columns:1fr;gap:8px}
   .rang{grid-template-columns:1fr}
   form{padding:22px}
   .bascule{display:none}
@@ -435,7 +435,7 @@ form .btn{margin-top:22px}
             <p class="sur">Esthétique</p>
             <h3>Cabine de soins</h3>
             <p>Une cabine fermée, au calme, pour les soins du visage, l'épilation ou le massage.</p>
-            <ul><li>Table de soin</li><li>Rangements et plan de travail</li><li>Porte fermée</li></ul>
+            <ul><li>Table de soin</li><li>Porte fermée</li><li>Rangements</li></ul>
             <div class="prix"><small>dès</small><b>90 €</b><small>TTC la journée</small></div>
             <a class="btn btn-plein" href="https://cowork.esthejob.fr/agenda/valena-coiffure" target="_blank" rel="noopener">Voir les créneaux</a>
           </div>
@@ -446,7 +446,7 @@ form .btn{margin-top:22px}
             <p class="sur">Ongles</p>
             <h3>Fauteuil d'onglerie</h3>
             <p>Un coin dédié aux mains et aux pieds, au cœur du salon.</p>
-            <ul><li>Table de manucure et lampe</li><li>Fauteuil de pédicure</li><li>Rangements</li></ul>
+            <ul><li>Manucure et lampe</li><li>Pédicure</li></ul>
             <div class="prix"><small>dès</small><b>70 €</b><small>TTC la journée</small></div>
             <a class="btn btn-plein" href="https://cowork.esthejob.fr/agenda/valena-coiffure" target="_blank" rel="noopener">Voir les créneaux</a>
           </div>
@@ -457,7 +457,7 @@ form .btn{margin-top:22px}
             <p class="sur">Coiffure</p>
             <h3>Poste de coiffure</h3>
             <p>Un fauteuil face aux grands miroirs, avec l'accès aux bacs et aux casques.</p>
-            <ul><li>Fauteuil et miroir</li><li>Trois bacs à shampoing</li><li>Casques séchoirs</li></ul>
+            <ul><li>Miroir</li><li>3 bacs</li><li>Casques</li></ul>
             <div class="prix"><small>dès</small><b>85 €</b><small>TTC la journée</small></div>
             <a class="btn btn-plein" href="https://cowork.esthejob.fr/agenda/valena-coiffure" target="_blank" rel="noopener">Voir les créneaux</a>
           </div>
